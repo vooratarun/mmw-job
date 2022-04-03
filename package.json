@@ -1,0 +1,44 @@
+{
+  "name": "nlearnv2-jobs",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "staging": "NODE_ENV=development PORT=5000 node index",
+    "production": "NODE_ENV=production PORT=5000 node index"
+  },
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@google-cloud/logging-winston": "^4.1.1",
+    "axios": "^0.21.1",
+    "cookie-parser": "~1.4.3",
+    "cors": "2.8.5",
+    "express": "~4.16.0",
+    "express-winston": "3.0.1",
+    "helmet": "^4.6.0",
+    "http-errors": "~1.6.2",
+    "lodash": "^4.17.21",
+    "moment": "2.23.0",
+    "morgan": "~1.9.0",
+    "node-cron": "2.0.3",
+    "pg": "6.4.2",
+    "pg-hstore": "2.3.2",
+    "pg-native": "3.0.0",
+    "sequelize": "5.19.1",
+    "uuid": "3.3.2",
+    "winston": "3.1.0"
+  },
+  "devDependencies": {
+    "babel-eslint": "^10.0.1",
+    "eslint": "^5.12.0",
+    "eslint-config-airbnb": "^17.1.0",
+    "eslint-config-airbnb-base": "^13.1.0",
+    "eslint-config-prettier": "^3.4.0",
+    "eslint-plugin-import": "^2.14.0",
+    "eslint-plugin-jsx-a11y": "^6.1.2",
+    "eslint-plugin-react": "^7.12.3",
+    "eslint-plugin-security": "^1.4.0",
+    "prettier": "^1.15.3"
+  }
+}

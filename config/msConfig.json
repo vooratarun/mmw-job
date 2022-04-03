@@ -1,0 +1,9 @@
+{
+  "staging": {
+    "auth": "http://3.111.140.16/auth/v1/auth/",
+    "payment" : "http://35.154.221.203:4000/ps/"
+  },
+  "production": {
+
+  }
+}

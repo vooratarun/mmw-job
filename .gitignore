@@ -1,0 +1,19 @@
+# Dependency directories
+node_modules/
+package-lock.json
+### Webstrom ###
+.idea
+.idea/
+.idea/*
+
+### Node ###
+logs
+*.log
+npm-debug.log*
+
+### Runtime data ###
+pids
+*.pid
+*.seed
+*.pid.lock
+/.idea/
