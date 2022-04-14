@@ -9,12 +9,10 @@ const addCredits = async () => {
         url: `${msConfig.match}/v1/addcredits`,
         headers: {
             "Content-Type": "application/json"
-        },
-        data: {
-        },
-        json: true
+        }
     };
-    return axios(options).then(resp => resp.data);
+    return axios(options).then(resp => resp.data)
+      .catch((err) => console.log);
 };
 
 module.exports = addCredits;
