@@ -1,6 +1,6 @@
 const axios = require("axios");
 
-const env = process.env.NODE_ENV || "development";
+const env = process.env.NODE_ENV || "staging";
 const msConfig = require("../config/msConfig.json")[env];
 
 const updateLiveScore = async () => {
