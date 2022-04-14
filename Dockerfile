@@ -19,7 +19,7 @@ RUN npm install
 
 # Bundle app source
 COPY . /usr/src/app
-RUN rm /etc/localtime && cp /usr/share/zoneinfo/Asia/Kolkata /etc/localtime
+#RUN rm /etc/localtime && cp /usr/share/zoneinfo/Asia/Kolkata /etc/localtime
 # Set Environment variables
 EXPOSE 3000
 CMD [ "npm", "run", "dev"]

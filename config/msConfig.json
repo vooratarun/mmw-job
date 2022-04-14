@@ -4,6 +4,8 @@
     "payment" : "http://35.154.221.203:4000/ps/"
   },
   "production": {
-
+    "auth": "https://mmw-auth-prod-75xfeha6ha-el.a.run.app/auth/v1/auth/",
+    "match" : "https://mmw-match-prod-75xfeha6ha-el.a.run.app/ms/",
+    "payment" : "https://mmw-payment-prod-75xfeha6ha-el.a.run.app/ps/"
   }
 }
