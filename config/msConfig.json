@@ -1,6 +1,7 @@
 {
   "staging": {
     "auth": "http://3.111.140.16/auth/v1/auth/",
+    "match": "http://3.111.140.16/ms/v1/",
     "payment" : "http://35.154.221.203:4000/ps/"
   },
   "production": {
