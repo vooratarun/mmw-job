@@ -10,7 +10,7 @@ const sampleJobCron = cron.schedule("* * * * *", async () => {
 
 
 // every 1 hour
-const addCreditsCron = cron.schedule("* * * * *", async () => {
+const addCreditsCron = cron.schedule("*/60 * * * *", async () => {
     console.log(" addCreditsCron running every hour ");
     try {
        let result =  await addCredits();
