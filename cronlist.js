@@ -11,6 +11,7 @@ const sampleJobCron = cron.schedule("0 23 * * *", async () => {
 
 // every 1 hour
 const addCreditsCron = cron.schedule("*/60 * * * *", async () => {
+  console.log("running every hour");
   addCredits();
   }, {scheduled: false}
 );
@@ -18,13 +19,16 @@ const addCreditsCron = cron.schedule("*/60 * * * *", async () => {
 
 // every 2 min
 const addPlaying11Cron = cron.schedule("*/2 * * * *", async () => {
+  console.log("running every 2 min");
+
   addPlaying11();
   }, {scheduled: false}
 );
 
 
-// every 2 mins
+// every 1 mins
 const updateLiveScoreCron = cron.schedule("*/1 * * * *", async () => {
+  console.log("running every 1 min");
   updateLiveScore();
   }, {scheduled: false}
 );
