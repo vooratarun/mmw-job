@@ -73,10 +73,10 @@ const autoSettleCron = cron.schedule("*/5 * * * *", async () => {
 );
 
 const start = () => {
-  // sampleJobCron.start();
-  // addCreditsCron.start();
-  // addPlaying11Cron.start();
-  // updateLiveScoreCron.start();
+  sampleJobCron.start();
+  addCreditsCron.start();
+  addPlaying11Cron.start();
+  updateLiveScoreCron.start();
   autoSettleCron.start();
   //withDrawJobCron.start()
 
