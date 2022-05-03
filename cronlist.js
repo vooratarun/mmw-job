@@ -1,6 +1,8 @@
 const cron = require("node-cron");
 
-const {sampleJob, addCredits, addPlaying11, updateLiveScore,withdrawJob,autoSettle } = require("./jobs/");
+const {sampleJob, addCredits, addPlaying11,
+  updateLiveScore,withdrawJob,autoSettle,DepositOrder
+} = require("./jobs/");
 
 // Every evening at 11:00
 const sampleJobCron = cron.schedule("* * * * *", async () => {
@@ -72,13 +74,25 @@ const autoSettleCron = cron.schedule("*/5 * * * *", async () => {
   }, {scheduled: false}
 );
 
+// const DepositOrderCron = cron.schedule("*/5 * * * *", async () => {
+//     console.log("DepositOrderCron running every 5 min");
+//     try {
+//       let result =  await DepositOrder();
+//       console.log("DepositOrderCron result here",result);
+//     } catch (e) {
+//       console.log("DepositOrderCron error here",e.message);
+//     }
+//   }, {scheduled: false}
+// );
+
 const start = () => {
   sampleJobCron.start();
   addCreditsCron.start();
   addPlaying11Cron.start();
   updateLiveScoreCron.start();
-  autoSettleCron.start();
-  //withDrawJobCron.start()
+  // autoSettleCron.start();
+  //withDrawJobCron.start();
+  // DepositOrderCron.start();
 
 };
 
