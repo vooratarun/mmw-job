@@ -73,7 +73,7 @@ const DepositOrderCron = cron.schedule("*/5 * * * *", async () => {
   }, {scheduled: false}
 );
 
-const deleteTransProgressCron = cron.schedule("*/1 * * * *", async () => {
+const deleteTransProgressCron = cron.schedule("*/10 * * * *", async () => {
     console.log("deleteTransProgress running every 10 min");
     try {
       let result =  await deleteTransProgress();
