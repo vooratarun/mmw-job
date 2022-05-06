@@ -2,11 +2,14 @@
   "staging": {
     "auth": "http://3.111.140.16/auth/v1/auth/",
     "match": "http://3.111.140.16/ms/v1/",
-    "payment" : "http://35.154.221.203:4000/ps/"
+    "payment" : "http://35.154.221.203:4000/ps/",
+    "admin_basic_auth" : "Basic YWRtaW46Skw1bjZmWUx5OQ=="
   },
   "production": {
     "auth": "https://mmw-auth-prod-75xfeha6ha-el.a.run.app/auth/v1/auth/",
     "match" : "https://mmw-match-prod-75xfeha6ha-el.a.run.app/ms/",
-    "payment" : "https://mmw-payment-prod-75xfeha6ha-el.a.run.app/ps/"
+    "payment" : "https://mmw-payment-prod-75xfeha6ha-el.a.run.app/ps/",
+    "admin_basic_auth" : "Basic YWRtaW46bjZmWUx5OU1LSGRmZHMyM2Rz"
+
   }
 }

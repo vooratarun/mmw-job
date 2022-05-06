@@ -6,9 +6,10 @@ const msConfig = require("../config/msConfig.json")[env];
 const DepositOrder = async () => {
     const options = {
         method: "post",
-        url: `http://localhost:4000/ps/v1/deposit-order-cron/`,
+        url: `${msConfig.payment}v1/deposit-order-cron/`,
         headers: {
-            "Content-Type": "application/json"
+            "Content-Type": "application/json",
+            "Authorization" : msConfig.admin_basic_auth
         },
         data: {
             "start_time" : "10 min",
@@ -16,7 +17,9 @@ const DepositOrder = async () => {
         },
         json: true
     };
+    console.log(options.url);
     return axios(options).then(resp => resp.data);
 };
 
 module.exports = DepositOrder;
+
