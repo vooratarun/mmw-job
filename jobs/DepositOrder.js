@@ -17,7 +17,7 @@ const DepositOrder = async () => {
         },
         json: true
     };
-    console.log(options.url);
+    console.log("DepositOrder url",options.url);
     return axios(options).then(resp => resp.data);
 };
 
