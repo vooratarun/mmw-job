@@ -5,6 +5,7 @@ const updateLiveScore = require("./updateLiveScore");
 const autoSettle = require("./autoSettle");
 const DepositOrder = require("./DepositOrder");
 const deleteTransProgress = require("./deleteTransProgress");
+const settelementJob = require("./settelementJob");
 
 module.exports = {
   sampleJob,
@@ -13,5 +14,6 @@ module.exports = {
   updateLiveScore,
   autoSettle,
   DepositOrder,
-  deleteTransProgress
+  deleteTransProgress,
+  settelementJob
 };

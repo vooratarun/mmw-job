@@ -1,7 +1,7 @@
 const cron = require("node-cron");
 
 const {sampleJob, addCredits, addPlaying11,
-  updateLiveScore,autoSettle,DepositOrder,deleteTransProgress
+  updateLiveScore,autoSettle,DepositOrder,deleteTransProgress,settelementJob
 } = require("./jobs/");
 
 // Every evening at 11:00
@@ -62,8 +62,8 @@ const updateLiveScoreCron = cron.schedule("*/1 * * * *", async () => {
 //   }, {scheduled: false}
 // );
 
-const DepositOrderCron = cron.schedule("*/5 * * * *", async () => {
-    console.log("DepositOrderCron running every 5 min");
+const DepositOrderCron = cron.schedule("*/15 * * * *", async () => {
+    console.log("DepositOrderCron running every 15 min");
     try {
       let result =  await DepositOrder();
       console.log("DepositOrderCron result here",result);
@@ -84,13 +84,24 @@ const deleteTransProgressCron = cron.schedule("*/10 * * * *", async () => {
   }, {scheduled: false}
 );
 
+const settelementJobCron = cron.schedule("*/5 * * * *", async () => {
+    console.log("settelementJob running every 5 min");
+    try {
+      let result =  await settelementJobCron();
+      console.log("settelementJob result here",result);
+    } catch (e) {
+      console.log("settelementJob error here",e.message);
+    }
+  }, {scheduled: false}
+);
+
 const start = () => {
   addCreditsCron.start();
   addPlaying11Cron.start();
   updateLiveScoreCron.start();
   DepositOrderCron.start();
   deleteTransProgressCron.start();
-
+  settelementJobCron.start();
 };
 
 module.exports = {

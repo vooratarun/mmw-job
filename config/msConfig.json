@@ -10,6 +10,5 @@
     "match" : "https://mmw-match-prod-75xfeha6ha-el.a.run.app/ms/",
     "payment" : "https://mmw-payment-prod-75xfeha6ha-el.a.run.app/ps/",
     "admin_basic_auth" : "Basic YWRtaW46bjZmWUx5OU1LSGRmZHMyM2Rz"
-
   }
 }
