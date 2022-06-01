@@ -87,7 +87,7 @@ const deleteTransProgressCron = cron.schedule("*/10 * * * *", async () => {
 const settelementJobCron = cron.schedule("*/5 * * * *", async () => {
     console.log("settelementJob running every 5 min");
     try {
-      let result =  await settelementJobCron();
+      let result =  await settelementJob();
       console.log("settelementJob result here",result);
     } catch (e) {
       console.log("settelementJob error here",e.message);
