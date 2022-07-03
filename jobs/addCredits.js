@@ -6,7 +6,7 @@ const msConfig = require("../config/msConfig.json")[env];
 const addCredits = async () => {
     const options = {
         method: "post",
-        url: `${msConfig.match}/v1/addcredits`,
+        url: `${msConfig.match}/v1/addcredits?sports_id=1`,
         headers: {
             "Content-Type": "application/json"
         },

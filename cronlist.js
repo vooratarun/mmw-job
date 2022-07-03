@@ -1,6 +1,6 @@
 const cron = require("node-cron");
 
-const {sampleJob, addCredits, addPlaying11, updateLiveScore } = require("./jobs/");
+const {sampleJob, addCredits, addCreditsSports2, addPlaying11, updateLiveScore } = require("./jobs/");
 
 //Every evening at 11:00
 const sampleJobCron = cron.schedule("0 23 * * *", async () => {
@@ -13,6 +13,12 @@ const sampleJobCron = cron.schedule("0 23 * * *", async () => {
 const addCreditsCron = cron.schedule("*/60 * * * *", async () => {
   console.log("running every hour");
   addCredits();
+  }, {scheduled: false}
+);
+
+const addCreditsSports2Cron = cron.schedule("*/60 * * * *", async () => {
+    console.log("running every hour");
+  addCreditsSports2();
   }, {scheduled: false}
 );
 
@@ -38,6 +44,7 @@ const updateLiveScoreCron = cron.schedule("*/1 * * * *", async () => {
 const start = () => {
   sampleJobCron.start();
   addCreditsCron.start();
+  addCreditsSports2Cron.start();
   addPlaying11Cron.start();
   updateLiveScoreCron.start();
 
