@@ -8,6 +8,7 @@ const autoSettle = require("./autoSettle");
 const DepositOrder = require("./DepositOrder");
 const deleteTransProgress = require("./deleteTransProgress");
 const settelementJob = require("./settelementJob");
+const updateMatches = require("./updateMatches");
 
 module.exports = {
   sampleJob,
@@ -18,5 +19,6 @@ module.exports = {
   autoSettle,
   DepositOrder,
   deleteTransProgress,
-  settelementJob
+  settelementJob,
+  updateMatches
 };

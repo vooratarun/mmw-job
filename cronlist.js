@@ -1,7 +1,8 @@
 const cron = require("node-cron");
 
 const {sampleJob, addCredits, addCreditsSports2, addPlaying11,
-  updateLiveScore,autoSettle,DepositOrder,deleteTransProgress,settelementJob
+  updateLiveScore,autoSettle,DepositOrder,deleteTransProgress,settelementJob,
+  updateMatches
 } = require("./jobs/");
 
 // Every evening at 11:00
@@ -107,6 +108,17 @@ const settelementJobCron = cron.schedule("*/5 * * * *", async () => {
   }, {scheduled: false}
 );
 
+const updateMatchesCron = cron.schedule("*/15 * * * *", async () => {
+    console.log(" addCreditsCron running every hour ");
+    try {
+      let result =  await addCreditsSports2();
+      console.log("addCredits result here",result);
+    }catch (e) {
+      console.log("addCredits error here",e);
+    }
+  }, {scheduled: false}
+);
+
 const start = () => {
   addCreditsCron.start();
   addCreditsSports2Cron.start();
@@ -115,6 +127,7 @@ const start = () => {
   DepositOrderCron.start();
   deleteTransProgressCron.start();
   settelementJobCron.start();
+  updateMatchesCron.start();
 };
 
 module.exports = {
