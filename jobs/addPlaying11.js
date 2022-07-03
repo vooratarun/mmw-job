@@ -9,10 +9,7 @@ const addPlaying11 = async () => {
         url: `${msConfig.match}/v1/addplaying11`,
         headers: {
             "Content-Type": "application/json"
-        },
-        data: {
-        },
-        json: true
+        }
     };
     return axios(options).then(resp => resp.data);
 };

@@ -5,14 +5,11 @@ const msConfig = require("../config/msConfig.json")[env];
 
 const updateLiveScore = async () => {
     const options = {
-        method: "get",
+        method: "post",
         url: `${msConfig.match}/v1/updatelivescore`,
         headers: {
             "Content-Type": "application/json"
-        },
-        data: {
-        },
-        json: true
+        }
     };
     return axios(options).then(resp => resp.data);
 };
