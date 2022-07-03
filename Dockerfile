@@ -21,5 +21,5 @@ RUN npm install
 COPY . /usr/src/app
 #RUN rm /etc/localtime && cp /usr/share/zoneinfo/Asia/Kolkata /etc/localtime
 # Set Environment variables
-EXPOSE 3000
-CMD [ "npm", "run", "dev"]
+EXPOSE 5000
+CMD [ "npm", "run", "production"]
