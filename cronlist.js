@@ -109,12 +109,12 @@ const settelementJobCron = cron.schedule("*/5 * * * *", async () => {
 );
 
 const updateMatchesCron = cron.schedule("*/15 * * * *", async () => {
-    console.log(" addCreditsCron running every hour ");
+    console.log(" updateMatches running every hour ");
     try {
-      let result =  await addCreditsSports2();
-      console.log("addCredits result here",result);
+      let result =  await updateMatches();
+      console.log("updateMatches result here",result);
     }catch (e) {
-      console.log("addCredits error here",e);
+      console.log("updateMatches error here",e);
     }
   }, {scheduled: false}
 );
