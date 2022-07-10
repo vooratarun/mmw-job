@@ -9,6 +9,7 @@ const DepositOrder = require("./DepositOrder");
 const deleteTransProgress = require("./deleteTransProgress");
 const settelementJob = require("./settelementJob");
 const updateMatches = require("./updateMatches");
+const addMegacontests = require("./addMegacontests");
 
 module.exports = {
   sampleJob,
@@ -20,5 +21,6 @@ module.exports = {
   DepositOrder,
   deleteTransProgress,
   settelementJob,
-  updateMatches
+  updateMatches,
+  addMegacontests
 };
