@@ -10,7 +10,8 @@ const {sampleJob,
   deleteTransProgress,
   settelementJob,
   updateMatches,
-  addMegacontests
+  addMegacontests,
+  addNormalContests
 } = require("./jobs/");
 
 // Every evening at 11:00
@@ -138,6 +139,18 @@ const addMegacontestsCron = cron.schedule("*/5 * * * *", async () => {
   }, {scheduled: false}
 );
 
+const addNormalContestsCron = cron.schedule("*/5 * * * *", async () => {
+    console.log(" addNormalContestsCron running every 5 min ");
+    try {
+      let result =  await addNormalContests();
+      console.log("addNormalContestsCron result here",result);
+    }catch (e) {
+      console.log("addNormalContestsCron error here",e);
+    }
+  }, {scheduled: false}
+);
+
+
 const start = () => {
   addCreditsCron.start();
   addCreditsSports2Cron.start();
@@ -148,6 +161,7 @@ const start = () => {
   settelementJobCron.start();
   updateMatchesCron.start();
   addMegacontestsCron.start();
+  addNormalContestsCron.start();
 };
 
 module.exports = {

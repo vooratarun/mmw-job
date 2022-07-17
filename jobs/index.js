@@ -10,6 +10,7 @@ const deleteTransProgress = require("./deleteTransProgress");
 const settelementJob = require("./settelementJob");
 const updateMatches = require("./updateMatches");
 const addMegacontests = require("./addMegacontests");
+const addNormalContests = require("./addNormalContests");
 
 module.exports = {
   sampleJob,
@@ -22,5 +23,6 @@ module.exports = {
   deleteTransProgress,
   settelementJob,
   updateMatches,
-  addMegacontests
+  addMegacontests,
+  addNormalContests
 };

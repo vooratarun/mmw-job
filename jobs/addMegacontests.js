@@ -5,7 +5,7 @@ const msConfig = require("../config/msConfig.json")[env];
 
 const addMegacontests = async () => {
     const options = {
-        method: "get",
+        method: "post",
         url: `${msConfig.match}/v1/match/addmegacontests`,
         headers: {
             "Content-Type": "application/json"
